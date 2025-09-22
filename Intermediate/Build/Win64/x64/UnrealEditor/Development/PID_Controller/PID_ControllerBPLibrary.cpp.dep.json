@@ -1,0 +1,16 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\unrealprojects\\personal\\proto\\plugins\\pid_controller\\source\\pid_controller\\private\\pid_controllerbplibrary.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\unrealprojects\\personal\\proto\\intermediate\\build\\win64\\x64\\protoeditor\\development\\unrealed\\sharedpch.unrealed.cpp20.h.pch",
+        "Includes": [
+            "c:\\unrealprojects\\personal\\proto\\plugins\\pid_controller\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\pid_controller\\definitions.pid_controller.h",
+            "c:\\unrealprojects\\personal\\proto\\plugins\\pid_controller\\source\\pid_controller\\public\\pid_controllerbplibrary.h",
+            "c:\\unrealprojects\\personal\\proto\\plugins\\pid_controller\\intermediate\\build\\win64\\unrealeditor\\inc\\pid_controller\\uht\\pid_controllerbplibrary.generated.h",
+            "c:\\unrealprojects\\personal\\proto\\plugins\\pid_controller\\source\\pid_controller\\public\\pid_controller.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

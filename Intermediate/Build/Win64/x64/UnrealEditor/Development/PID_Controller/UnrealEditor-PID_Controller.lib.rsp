@@ -1,0 +1,14 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-PID_Controller.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/UnrealProjects/Personal/PROTO/Intermediate/Build/Win64/x64/PROTOEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_5.h.obj"
+"C:/UnrealProjects/Personal/PROTO/Plugins/PID_Controller/Intermediate/Build/Win64/x64/UnrealEditor/Development/PID_Controller/Module.PID_Controller.cpp.obj"
+"C:/UnrealProjects/Personal/PROTO/Plugins/PID_Controller/Intermediate/Build/Win64/x64/UnrealEditor/Development/PID_Controller/PID_Controller.cpp.obj"
+"C:/UnrealProjects/Personal/PROTO/Plugins/PID_Controller/Intermediate/Build/Win64/x64/UnrealEditor/Development/PID_Controller/PID_FunctionLibrary.cpp.obj"
+"C:/UnrealProjects/Personal/PROTO/Plugins/PID_Controller/Intermediate/Build/Win64/x64/UnrealEditor/Development/PID_Controller/Default.rc2.res"
+/OUT:"C:/UnrealProjects/Personal/PROTO/Plugins/PID_Controller/Intermediate/Build/Win64/x64/UnrealEditor/Development/PID_Controller/UnrealEditor-PID_Controller.lib"

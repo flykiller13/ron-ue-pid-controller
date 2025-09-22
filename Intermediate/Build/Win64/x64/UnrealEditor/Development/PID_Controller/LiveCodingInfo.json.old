@@ -1,0 +1,12 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.PID_Controller.cpp.obj": [
+			"PID_Controller.init.gen.cpp.obj",
+			"PID_ControllerBPLibrary.gen.cpp.obj",
+			"PerModuleInline.gen.cpp.obj",
+			"PID_Controller.cpp.obj",
+			"PID_ControllerBPLibrary.cpp.obj"
+		]
+	}
+}
